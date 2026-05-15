@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Malla Horaria",
+  "description": "Aplicativo interactivo para gestión de horarios con filtros dinámicos y edición drag & drop.",
+  "requestFramePermissions": []
+}
